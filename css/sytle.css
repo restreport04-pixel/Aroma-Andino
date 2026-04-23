@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.encabezado-principal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: linear-gradient(135deg, #2c1e12, #4b3621); 
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logotipo h1 span {
+    color: #d4a373;
+}
+
+.navegacion {
+    display: flex;
+    gap: 25px; 
+}
+
+.navegacion a {
+    color: white;
+    text-decoration: none;
+    font-weight: 400;
+    transition: 0.3s;
+}
+
+.navegacion a:hover {
+    color: #d4a373;
+}
+
+.seccion-hero {
+    display: flex;
+    align-items: center;
+    min-height: 80vh;
+    padding: 50px 7%;
+    background: linear-gradient(to right, #fdfcfb, #e2d1c3); 
+}
+
+.contenedor-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.contenido-hero {
+    flex: 1;
+}
+
+.contenido-hero h2 {
+    font-size: 3rem;
+    color: #2c1e12;
+    margin-bottom: 20px;
+}
+
+.imagen-hero img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 20px 20px 60px #bebebe;
+}
+
+.boton-accion {
+    display: inline-block;
+    padding: 15px 35px;
+    background: #6f4e37;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    margin-top: 20px;
+    transition: transform 0.3s;
+}
+
+.boton-accion:hover {
+    transform: scale(1.05);
+}
+
+.seccion-beneficios {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 80px 7%;
+    background: linear-gradient(to bottom, #ffffff, #f4e4d7);
+}
+
+.tarjeta-beneficio {
+    flex: 1;
+    padding: 40px;
+    text-align: center;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #6f4e37, #8d6e63); 
+    color: white;
+    transition: 0.3s;
+}
+
+.tarjeta-beneficio:hover {
+    transform: translateY(-10px);
+}
+
+.seccion-productos {
+    padding: 80px 7%;
+    background: linear-gradient(to right, #f4e4d7, #e2d1c3);
+}
+
+.titulo-seccion {
+    text-align: center;
+    margin-bottom: 50px;
+    color: #2c1e12;
+}
+
+.contenedor-productos {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.producto-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.producto-item img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+}
+
+.seccion-experiencia {
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&q=80&w=1200');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+}
+
+.seccion-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 100px 7%;
+    background: linear-gradient(to right, #2c1e12, #6f4e37);
+    color: white;
+    text-align: center;
+    gap: 20px;
+}
+
+.boton-lujo {
+    padding: 18px 45px;
+    border: 2px solid #d4a373;
+    background: transparent;
+    color: #d4a373;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.boton-lujo:hover {
+    background: #d4a373;
+    color: white;
+}
+
+.pie-pagina {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 7%;
+    background: linear-gradient(to right, #1a1a1a, #2c1e12);
+    color: #8d6e63;
+    font-size: 0.9rem;
+}
+
+.redes-sociales {
+    display: flex;
+    gap: 20px;
+}
+
+.redes-sociales a {
+    color: #d4a373;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .encabezado-principal, .contenedor-hero, .seccion-beneficios, .pie-pagina {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    
+    .navegacion {
+        flex-direction: column;
+    }
+}
